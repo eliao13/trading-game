@@ -1,7 +1,7 @@
-const VERSION = 'bt-2aa3c50dcf';
+const VERSION = 'bt-ce5a5c6c67';
 // The data files are in the install list too: on the first visit the page fetches them before
 // this worker is in control, so without this the app would not work offline until a second visit.
-const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png', 'tape-5m-1.json', 'tape-5m-2.json', 'tape-1m-1.json', 'tape-1m-2.json', 'tape-1m-3.json'];
+const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png', 'tape-5m-1.json', 'tape-5m-2.json', 'tape-1m-1.json', 'tape-1m-2.json', 'tape-1m-3.json', 'tape-1m-4.json'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
 });

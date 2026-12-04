@@ -685,7 +685,7 @@ let DAY = DAY5, BM = 5;
 const ORN = () => (S && S.orMin === 15 ? 15 : 30) / BM; // bars in the drawn opening range (15 or 30 min; the ORB tag always uses 30)
 const useTF = r => { BM = r && r.tf === '1m' ? 1 : 5; DAY = 390 / BM; };
 const MODES = {daily: {label: 'Daily', file: 'data.json'}, m5: {label: '5-min', files: ['tape-5m-1.json', 'tape-5m-2.json']}};
-const M1_FILES = ['tape-1m-1.json', 'tape-1m-2.json', 'tape-1m-3.json'];
+const M1_FILES = ['tape-1m-1.json', 'tape-1m-2.json', 'tape-1m-3.json', 'tape-1m-4.json'];
 const MODE_TYPES = {daily: ['bos', 'failed', 'retest', 'hl', 'inside', 'range'], m5: ['orb', 'pdhl', 'bos', 'failed', 'retest', 'hl', 'inside', 'range']};
 const CALL_N = 5;
 const gameOf = r => (r && r.game) || 'trade';
